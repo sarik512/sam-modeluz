@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="SAM MODEL">
+  <circle cx="100" cy="100" r="100" fill="#0A0A0B"/>
+  <text x="100" y="98" text-anchor="middle" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="900" font-size="62" letter-spacing="-1" fill="#FFFFFF">SAM</text>
+  <text x="100" y="146" text-anchor="middle" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="900" font-size="40" letter-spacing="0" fill="#F21DE0">MODEL</text>
+</svg>
