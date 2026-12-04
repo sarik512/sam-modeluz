@@ -152,13 +152,23 @@ window.SAM_I18N = {
 
     /* сообщения формы */
     "msg.invalid": "Iltimos, ism, yosh va telefonni to‘ldiring.",
-    "msg.ok": "Xabar nusxalandi! Telegram ochildi — uni administratorga joylashtiring va yuboring.",
-    "msg.okNoCopy": "Telegram ochildi. Administratorga ma’lumotlaringizni yuboring."
+    "msg.ok": "Telegram ochildi — ariza matni allaqachon xabar maydonida, «Yuborish»ni bosing. Agar maydon bo‘sh bo‘lsa, matnni joylashtiring: u nusxalangan.",
+    "msg.okNoCopy": "Telegram ochildi — ariza matni xabar maydonida, «Yuborish»ni bosing.",
+    "msg.hello": "Assalomu alaykum! SAM MODEL saytidan ariza",
+    "msg.dir": "Yo‘nalish",
+    "msg.name": "Ism",
+    "msg.age": "Yosh",
+    "msg.phone": "Telefon / Telegram"
   },
 
   ru: {
     "msg.invalid": "Пожалуйста, заполните имя, возраст и телефон.",
-    "msg.ok": "Сообщение скопировано! Открылся Telegram — вставьте его в чат с администратором и отправьте.",
-    "msg.okNoCopy": "Открылся Telegram. Отправьте администратору свои данные."
+    "msg.ok": "Открылся Telegram — текст заявки уже в поле сообщения, нажмите «Отправить». Если поле пустое — вставьте текст, он скопирован.",
+    "msg.okNoCopy": "Открылся Telegram — текст заявки уже в поле сообщения, нажмите «Отправить».",
+    "msg.hello": "Здравствуйте! Заявка с сайта SAM MODEL",
+    "msg.dir": "Направление",
+    "msg.name": "Имя",
+    "msg.age": "Возраст",
+    "msg.phone": "Телефон / Telegram"
   }
 };

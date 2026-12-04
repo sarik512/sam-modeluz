@@ -461,10 +461,11 @@ ul, ol { padding: 0; list-style: none; }
 .social:hover { border-color: var(--pink); background: rgba(242, 29, 224, .08); }
 .social svg { width: 20px; height: 20px; fill: none; stroke: var(--pink); stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
 .social svg .fill { fill: var(--pink); stroke: none; }
-.map { position: relative; min-height: 460px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--ink-2); }
-.map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(.2) contrast(1.05); }
-.map__link { position: absolute; left: 16px; bottom: 16px; padding: 12px 18px; border-radius: 99px; background: var(--black); font-weight: 700; font-size: 14px; border: 1px solid var(--line); }
-.map__link:hover { background: var(--pink); border-color: var(--pink); }
+.map { display: flex; flex-direction: column; min-height: 460px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--ink-2); }
+.map iframe { flex: 1; width: 100%; min-height: 400px; border: 0; filter: grayscale(.2) contrast(1.05); }
+/* кнопка — полосой под картой, чтобы не перекрывать карточку организации Яндекса */
+.map__link { display: block; padding: 16px 20px; text-align: center; background: var(--black); font-weight: 700; font-size: 14px; border-top: 1px solid var(--line); transition: background .2s; }
+.map__link:hover { background: var(--pink); }
 
 /* Footer */
 .footer { position: relative; padding: 50px 0 0; border-top: 1px solid var(--line); overflow: hidden; }

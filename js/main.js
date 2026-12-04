@@ -140,19 +140,25 @@
       return;
     }
 
+    const L = (key) => t(key, currentLang);
     const message = [
-      "Здравствуйте! Заявка с сайта SAM MODEL",
-      `Направление: ${dir}`,
-      `Имя: ${name}`,
-      `Возраст: ${age}`,
-      `Телефон / Telegram: ${phone}`,
+      L("msg.hello"),
+      `${L("msg.dir")}: ${dir}`,
+      `${L("msg.name")}: ${name}`,
+      `${L("msg.age")}: ${age}`,
+      `${L("msg.phone")}: ${phone}`,
       insta ? `Instagram: ${insta}` : null
     ].filter(Boolean).join("\n");
 
-    let copied = false;
-    try { await navigator.clipboard.writeText(message); copied = true; } catch (_) { /* нет доступа к буферу */ }
+    // Текст подставляется в поле ввода чата через ?text= (deep link Telegram).
+    // Дополнительно копируем в буфер — на случай клиента, который параметр не поддерживает.
+    // Копирование запускаем до window.open, пока у страницы есть фокус и жест пользователя.
+    const copying = navigator.clipboard
+      ? navigator.clipboard.writeText(message).then(() => true, () => false)
+      : Promise.resolve(false);
+    window.open(`https://t.me/${TELEGRAM_ADMIN}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
 
-    window.open(`https://t.me/${TELEGRAM_ADMIN}`, "_blank", "noopener");
+    const copied = await copying;
     status.textContent = t(copied ? "msg.ok" : "msg.okNoCopy", currentLang);
     status.className = "form__status is-ok";
   });
