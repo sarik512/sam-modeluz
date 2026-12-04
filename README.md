@@ -78,4 +78,8 @@ python -m http.server 5510
 
 ## Публикация
 
-Любой статический хостинг: GitHub Pages, Netlify, Vercel, Cloudflare Pages или обычный хостинг с доменом (например, `sammodel.uz`) — достаточно загрузить содержимое папки.
+Сайт опубликован на GitHub Pages: **https://sarik512.github.io/sam-modeluz/**
+(репозиторий `sarik512/sam-modeluz`, ветка `main`, корень). Любой `git push` в `main` обновляет сайт за 1–2 минуты.
+
+Если появится свой домен (например, `sammodel.uz`): Settings → Pages → Custom domain, и поменять адреса в `og:url` / `og:image` в `index.html`.
+Подойдёт и любой другой статический хостинг (Netlify, Vercel, Cloudflare Pages) — достаточно загрузить содержимое папки.
